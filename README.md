@@ -1,66 +1,29 @@
-# 👋 Hi there! I'm a Web Developer with 4+ Years of Experience
+# Hi, I'm Mahfudin Dwi Prasetyo 👋
 
-I'm a passionate and results-driven **Web Developer** with over 4 years of professional experience in the IT industry — focusing on web programming, system maintenance, and application development.
+Full Stack Software Engineer specializing in modern web application development, backend engineering, and AI-powered solutions.
 
-🎓 I hold a Diploma in Information Systems from Dinamika University Surabaya (Class of 2020), and I’m deeply committed to continuous learning and efficient collaboration. I specialize in building **scalable**, **secure**, and **high-performance web applications** using modern technologies.
+I build scalable web applications, business information systems, and AI-integrated applications using modern technologies.
 
----
+### Core Expertise
+- Full Stack Web Development
+- Backend Engineering & REST APIs
+- Database Design & System Architecture
+- AI-Assisted Software Development
+- LLM Applications & AI Agents
+- Generative AI Integration
 
-## 💼 Professional Experience
+### Tech Stack
+- Backend: PHP, Laravel, CodeIgniter, Node.js
+- Frontend: React.js, Vue.js, JavaScript, TypeScript
+- Database: MySQL, PostgreSQL, MongoDB
+- AI: Gemini API, OpenAI API, LLM Integration
+- Tools: Git, GitHub, GitLab, Claude Code, Cursor, Antigravity
 
-Over the years, I’ve worked as an **IT Programmer** and **Production & Maintenance Manager**, leading and contributing to various projects — from internal systems to client-focused websites.
+### Professional Highlights
+- 11–20 software and web development projects
+- Experience serving 10–20 freelance clients
+- AI application development and API integration
+- Production maintenance and technical instruction
 
-I don’t just deliver working code — I care about **system maintainability**, **data integrity**, and **smooth deployment**.
-
----
-
-## 🔧 Tech Stack & Skills
-
-### 💻 Languages & Frameworks
-- HTML, CSS, JavaScript, PHP  
-- CodeIgniter, Laravel, Express.js, Next.js  
-- Vue.js, React.js, Bootstrap, Tailwind CSS
-
-### 🗄️ Database & Backend
-- PostgreSQL, MongoDB, MySQL  
-- RESTful API design and integration
-
-### 🔧 Tools & Workflow
-- Git & GitHub, CMS integration, server & web hosting
-- Database schema design, UML diagrams, Flowcharts
-
-### 🖥️ OS & Deployment
-- Windows & Linux (Ubuntu-based)  
-- Server setup and maintenance
-
----
-
-## 🌍 Freelance & Side Projects
-
-In addition to full-time roles, I also work as a **freelancer**, helping small businesses and individuals with:
-- Custom website development  
-- Website performance optimization  
-- Server configuration & troubleshooting
-
----
-
-## 🧠 Soft Skills
-- ✅ Fast learner & self-motivated  
-- ✅ Strong problem-solving mindset  
-- ✅ Effective in remote collaboration  
-- ✅ Detail-oriented and time-efficient
-
----
-
-## 🚀 Let’s Work Together!
-
-I’m actively seeking **remote opportunities** as a **Full Stack Developer** or **Back-End Developer** — where I can contribute to innovative projects and grow with a great team.
-
-<!-- 📫 **Reach me at:**
-- 🌐 Portfolio: [your-portfolio-link.com](https://your-portfolio-link.com)
-- 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/yourname)
-- 📧 Email: yourname@email.com -->
-
----
-
-> ⭐ Feel free to explore my repositories, and let’s connect to build something impactful together!
+### Let's Connect
+🌐 https://tubanictcode.com
